@@ -1,0 +1,3 @@
+Welcome to the riscv-pk wiki!
+
+pk is the proxy kernel. It can allow a regular linux application to run on a bare metal target simulator by providing a linux startup environment and emulating linux system calls. This has a lot of limitations as it doesn’t support all syscalls or all features of the syscalls it supports. from [link](https://forums.sifive.com/t/what-is-the-difference-in-pk-and-bbl/2006)
